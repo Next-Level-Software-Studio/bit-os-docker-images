@@ -1,0 +1,7 @@
+variables:
+  GH_SYNC_BRANCHES: "^(main|master)$"
+
+include:
+  - project: 'next-level-software-studio/github-mirror-template'
+    ref: main
+    file: '/mirror-to-github.yml'
